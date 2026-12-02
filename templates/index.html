@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hola Mundo DevOps</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298, #7b2ff7);
+      color: #fff;
+      padding: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 20px;
+      padding: 48px 40px;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .emoji { font-size: 64px; margin-bottom: 12px; }
+    h1 { font-size: 2rem; margin-bottom: 10px; }
+    p.sub { opacity: 0.85; margin-bottom: 28px; }
+    .pipeline {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+    .step {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .info {
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 12px;
+      padding: 14px;
+      font-family: Consolas, monospace;
+      font-size: 0.9rem;
+    }
+    .info span { color: #7dffb3; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="emoji">🚀</div>
+    <h1>¡Hola Mundo desde DevOps!</h1>
+    <p class="sub">Mi primera app con Flask, Docker y Docker Hub</p>
+
+    <div class="pipeline">
+      <div class="step">💻 Código</div>
+      <div class="step">🐳 Docker</div>
+      <div class="step">☁️ Docker Hub</div>
+    </div>
+
+    <div class="info">
+      Servidor: <span>{{ hostname }}</span>
+    </div>
+  </div>
+</body>
+</html>
